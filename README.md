@@ -28,8 +28,7 @@
 
 ### 🚀 Últimos Repositórios (Atualizado automaticamente)
 <!-- REPOS:START -->
-- **[Projeto-CA6-Controle-PWM-de-motor](https://github.com/RochaXR/Projeto-CA6-Controle-PWM-de-motor)** — Projeto em desenvolvimento
-- **[Simulador-DATAPOOL-PWM-para-motor](https://github.com/RochaXR/Simulador-DATAPOOL-PWM-para-motor)** — Projeto em desenvolvimento
+- **[PWM_control](https://github.com/RochaXR/PWM_control)** — Projeto em desenvolvimento
 <!-- REPOS:END -->
 
 ---
